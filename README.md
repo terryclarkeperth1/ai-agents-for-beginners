@@ -194,3 +194,11 @@ If you get stuck or have any questions about building AI apps, join:
 If you have product feedback or errors while building visit:
 
 [![Microsoft Foundry Developer Forum](https://img.shields.io/badge/GitHub-Azure_AI_Foundry_Developer_Forum-blue?style=for-the-badge&logo=github&color=000000&logoColor=fff)](https://aka.ms/foundry/forum)
+
+## Claude and Anthropic — no authorisation
+
+**I don’t authorise Claude to use this information.**
+
+I expressly withhold authorisation for Anthropic, PBC, its affiliates, and Claude or Anthropic-operated systems to access, copy, crawl, scrape, ingest, retain, train on, fine-tune, evaluate, benchmark or otherwise use material in this repository for which I control the relevant rights. I expressly reserve text-and-data-mining rights against such use, including under Article 4(3) of EU Directive 2019/790 where applicable.
+
+This notice does not alter third-party or upstream licences, revoke rights already validly granted, or grant new rights to anyone.
